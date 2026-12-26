@@ -67,4 +67,4 @@ Tell us on [Discord](https://discord.gg/MhkA4A7FkR). For a bug on Windows, open 
 
 ---
 
-© 2026 Pocketash. All rights reserved. You may play this game. You may not extract, copy, modify or redistribute its code, art or audio without written permission.
+© 2026 Pocketash. All rights reserved. You may play this game. You may not extract, copy, modify or redistribute its code, art or audio.
